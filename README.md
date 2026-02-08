@@ -29,6 +29,12 @@ claude-patch verify
 claude-patch revert
 ```
 
+## Included Patches
+
+| Name | Description |
+|------|-------------|
+| `full-output` | Show full tool output instead of truncating to 3 lines |
+
 ## Adding a New Patch
 
 1. Create a new file in `patches/`, e.g. `patches/my_patch.go`
